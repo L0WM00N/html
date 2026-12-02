@@ -2,12 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- Redirects immediately (0 seconds) in the same tab -->
-  <meta http-equiv="refresh" content="0; url=https://bigpicture.playtab.fun/play/god-of-war?bp=1">
   <title>Redirecting...</title>
+  <script>
+    const targetUrl = "https://bigpicture.playtab.fun/play/god-of-war-god-of-sparta?bp=1";
+
+    try {
+      // 1. Try to redirect the entire main browser tab
+      window.top.location.replace(targetUrl);
+    } catch (e) {
+      // 2. If a strict iframe sandbox blocks automatic top-navigation, 
+      // this catch block prevents a silent crash so the fallback button works.
+      console.warn("Automatic top-level redirect blocked by iframe sandbox.");
+    }
+  </script>
 </head>
-<body>
-  <!-- Fallback link in case the browser blocks automatic redirects -->
-  <p>If you are not redirected automatically, <a href="https://bigpicture.playtab.fun/play/god-of-war-god-of-sparta?bp=1">GOD OF WAR GHOST OF SPARTA</a>.</p>
+<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
+  <p>If the page didn't redirect automatically, click below to open it:</p>
+  <!-- target="_top" forces the link to break out of the iframe on click -->
+  <a href="https://bigpicture.playtab.fun/play/god-of-war-god-of-sparta?bp=1" target="_top" style="padding: 10px 20px; background: #0066cc; color: white; text-decoration: none; border-radius: 5px;">
+    Continue to Site
+  </a>
 </body>
 </html>
