@@ -930,7 +930,7 @@ header {
         
 <a href="https://freekz.to">
             <div class="image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN4yrMQLArDxzB4kVaJpZ5v5lods2XYIaoodZadQaAqQ&s=10" alt="bCine"/>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN4yrMQLArDxzB4kVaJpZ5v5lods2XYIaoodZadQaAqQ&amp;s=10" alt="bCine"/>
               <div class="hover-text">bCine</div>
         </div>
         </a>
@@ -944,31 +944,60 @@ header {
 
 <a href="https://svrl.org/api/g/skyrim/">
             <div class="image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS8g2o_kW37mQMlkl676q9w1ckkTko1SBFy-QZEyymVA&s=10" alt="Skyrim"/>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS8g2o_kW37mQMlkl676q9w1ckkTko1SBFy-QZEyymVA&amp;s=10" alt="Skyrim"/>
               <div class="hover-text">Skyrim</div>
         </div>
         </a>
 
 <a href="https://svrl.org/api/g/cssurf/?map=boreas">
             <div class="image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpMZRcG6OdOIUpZW1UBniMcG7cVNLtV6ODtfDn1vHP-g&s=10" alt="CS Surf"/>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpMZRcG6OdOIUpZW1UBniMcG7cVNLtV6ODtfDn1vHP-g&amp;s=10" alt="CS Surf"/>
               <div class="hover-text">CS Surf</div>
         </div>
         </a>
 
 <a href="https://wobrix.io">
             <div class="image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK9Vwab8ip8ZGWdaa5ISbopt-jqdL8G3Z6BpfvMrrRGg&s=10" alt="Wobrix.io"/>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK9Vwab8ip8ZGWdaa5ISbopt-jqdL8G3Z6BpfvMrrRGg&amp;s=10" alt="Wobrix.io"/>
               <div class="hover-text">Wobrix.io</div>
         </div>
         </a>
 
 <a href="https://svrl.org/api/g/mimicparty/mimicparty.html">
             <div class="image-container">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi_Hvp0pXt8sn0H1fQXvJTO2RuLOTe6UNfyo-Za1ebLA&s=10" alt="Mimic Party"/>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi_Hvp0pXt8sn0H1fQXvJTO2RuLOTe6UNfyo-Za1ebLA&amp;s=10" alt="Mimic Party"/>
               <div class="hover-text">Mimic Party</div>
         </div>
         </a>
+
+<a href="https://viperoneone.com">
+            <div class="image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNbkScsE-dDw2LQOu0QnveScEpAB61M3yXAFoy_Lfn4w&amp;s=10" alt="Viper 11 Flight Sim"/>
+              <div class="hover-text">Viper 11 Flight Sim</div>
+        </div>
+        </a>
+
+<a href="https://patch.gg/play/blendi/quarantine">
+            <div class="image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAtBcaKIFtZyg6oW0KbSG-YcpkU5b6MpLi3pPNHnNQpw&amp;s=10" alt="Quarantine"/>
+              <div class="hover-text">Quarantine</div>
+        </div>
+        </a>
+
+<a href="https://www.chimera.audio">
+            <div class="image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyvYMQ_FMbeJXnuJYRoeObW65_9lvaUgVmwnSvBqYY5A&amp;s=10" alt="Chimera Audio"/>
+              <div class="hover-text">Chimera Audio</div>
+        </div>
+        </a>
+
+<a href="https://teleoperator.mindblown.ai">
+            <div class="image-container">
+            <img src="https://threejs.org/files/projects/2115428459791225092.jpg" alt="Mindblown"/>
+              <div class="hover-text">Mindblown</div>
+        </div>
+        </a>
+
 
     
      </div>
