@@ -998,6 +998,13 @@ header {
         </div>
         </a>
 
+<a href="#" data-game-url="https://cdn.jsdelivr.net/gh/lanc3r-not-a-dev/winah@main/html/index.html">
+            <div class="image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzx3nCr3-uut0z_rqKaTbjcsLoYpCMfXS631Wl-zMSIw&amp;s=10" alt="No I'm Not a Human"/>
+              <div class="hover-text">No I'm not a human</div>
+            </div>
+        </a>
+
 
     
      </div>
