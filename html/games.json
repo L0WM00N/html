@@ -3,5 +3,12 @@
   "name": "Among Us",
   "file": "amongus.html",
   "icon": ""
-  }
+  },
+  
+  {
+  "name": "FNaF",
+  "file": "fnaf.html",
+  "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvkhBCCpyoVErOsNX7FoHEcHbBOi1ZX-j9TAjZnWqexg&s=10"
+ },
+
 ]
